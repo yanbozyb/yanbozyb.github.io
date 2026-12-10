@@ -156,7 +156,7 @@
         <span style="font-weight: 500;">Research Interests:</span>
         <ul>
 <li>Cloud and AI Infrastructure</li>
-<li>Storage and Memory Systems</li>
+<li>Memory and Storage Systems</li>
 <li>Efficient I/O Processing</li>
 <li>Software/Hardware Co-design</li>
 </ul>
@@ -189,40 +189,102 @@ window.addEventListener('resize', adjustMargin);
 window.addEventListener('load', adjustMargin);
 </script>
 
-<p>I am a forth-year Ph.D. student in Computer Science at <a href="https://ucsd.edu/">UC San Diego</a>, advised by Prof. <a href="https://swanson.ucsd.edu/">Steven Swanson</a>.
-I am interested in computer systems for cloud and AI infrastructure. My current work focuses on rearchitecting storage systems for emerging hardware technologies (<a href="https://ieeexplore.ieee.org/document/8567374">SC2'18</a>, <a href="https://www.usenix.org/system/files/atc20-xue_0.pdf">USENIX ATC'20</a>, <a href="https://yanbozyb.github.io/paper/csal_eurosys.pdf">EuroSys'24</a>), improving I/O processing efficiency (<a href="https://yanbozyb.github.io/paper/sandman_sosp.pdf">SOSP'25</a>, <a href="https://www.usenix.org/conference/fast26/presentation/yang">FAST'26</a>), and designing memory management beyond traditional boundaries (<a href="https://www.usenix.org/conference/osdi26/presentation/zhou-yanbo">OSDI'26</a>). I also collaborate with other researchers to address system-level challenges for AI agents (<a href="https://arxiv.org/abs/2607.00151">arXiv'26a</a>, <a href="https://arxiv.org/abs/2610.41508">arXiv'26b</a>).</p>
-<p>Before my Ph.D., I was a software engineer at <strong>Alibaba Cloud</strong> (2019 - 2023) where I built Alibaba Cloud’s <a href="https://www.alibabacloud.com/help/en/ecs/user-guide/local-disks">local storage product portfolio</a> from the ground up as a founding member of the team. At Alibaba, I led the <a href="../paper/csal_eurosys.pdf">Cloud Storage Acceleration Layer (CSAL)</a> project, which enabled the deployment of high-density QLC SSDs to replace HDDs in cloud storage systems.
-Another significant project I led was an <a href="https://www.usenix.org/conference/fast26/presentation/yang">ASIC/SoC co-designed DPU</a> for cloud local storage, which received the <strong>Best Paper Award</strong> at USENIX FAST'26.</p>
+<p>I am a fourth-year Ph.D. student in Computer Science at <a href="https://ucsd.edu/">UC San Diego</a>, advised by Prof. <a href="https://swanson.ucsd.edu/">Steven Swanson</a>.
+My research focuses on building system software across memory, storage, and I/O for cloud and agentic AI infrastructure.
+My work includes software-defined memory (<a href="https://www.usenix.org/conference/osdi26/presentation/zhou-yanbo">OSDI'26</a>), reliable and cost-effective storage systems (<a href="https://www.usenix.org/system/files/atc20-xue_0.pdf">USENIX ATC'20</a>, <a href="https://yanbozyb.github.io/paper/csal_eurosys.pdf">EuroSys'24</a>), and efficient I/O processing (<a href="https://yanbozyb.github.io/paper/sandman_sosp.pdf">SOSP'25</a>, <a href="https://www.usenix.org/conference/fast26/presentation/yang">FAST'26</a>). More recently, I have been exploring agent-native memory and storage systems to scale execution and serving of AI agents (<a href="https://arxiv.org/abs/2612.14394">arXiv'26a</a>, <a href="https://arxiv.org/abs/2610.41508">arXiv'26b</a>, <a href="https://arxiv.org/abs/2607.00151">arXiv'26c</a>).</p>
+<p>Before my Ph.D., I was a software engineer at <strong>Alibaba Cloud</strong> (2019 - 2023) where I built Alibaba Cloud’s <a href="https://www.alibabacloud.com/help/en/ecs/user-guide/local-disks">local storage product portfolio</a> from the ground up as a founding member of the team. At Alibaba, I led the <a href="../paper/csal_eurosys.pdf">Cloud Storage Acceleration Layer (CSAL)</a> project, which enabled the adoption of high-density QLC SSDs in place of HDDs in cloud storage systems.
+Another significant project I led was an <a href="https://www.usenix.org/conference/fast26/presentation/yang">ASIC/SoC co-designed DPU</a> for cloud storage, which received the <strong>Best Paper Award</strong> at USENIX FAST'26.</p>
 <p class="job-market-notice">I am on the job market, looking for faculty roles in systems! Check out my <a href="../cv.pdf">CV</a> and <a href="../jobmarket/statement.pdf">Research Statement</a>.</p>
-<h2 id="representative-publications" class="color-head-light">Representative Publications</h2>
+<p><h2 id="selected-publications" class="color-head-light">Selected Publications</h2>
 
-<ul>
-<li>
-<p><strong>Break on Through to the Other Side: Pooling Memory Elastically with RamRyder</strong><br>
+<div class="pub-item">
+  <div class="pub-venue">OSDI&#39;26</div>
+  <div class="pub-content">
+    <strong>Break on Through to the Other Side: Pooling Memory Elastically with RamRyder</strong><br>
 <strong><span class="name">Yanbo Zhou</span></strong>, <span class="name">Erci Xu</span>, <span class="name">Dongjoo Seo</span>, <span class="name">Adam Manzanares</span>, <span class="name">Steven Swanson</span><br>
 20th USENIX Symposium on Operating Systems Design and Implementation (OSDI), 2026.<br>
-<a href="https://www.usenix.org/system/files/osdi26-zhou-yanbo.pdf">[Paper]</a> / <a href="../slides/osdi26_slides_11_zhou-yanbo.pdf">[Slides]</a> / <a href="https://www.usenix.org/conference/osdi26/presentation/zhou-yanbo">[Talk]</a> / <a href="https://ramryder-project.github.io/">[Project Page]</a></p>
-</li>
-<li>
-<p><strong>Here, There and Everywhere: The Past, the Present and the Future of Local Storage in Cloud</strong><br>
+<a href="https://www.usenix.org/system/files/osdi26-zhou-yanbo.pdf">[Paper]</a> / <a href="../slides/osdi26_slides_11_zhou-yanbo.pdf">[Slides]</a> / <a href="https://www.usenix.org/conference/osdi26/presentation/zhou-yanbo">[Talk]</a> / <a href="https://ramryder-project.github.io/">[Project Page]</a>
+  </div>
+</div>
+</p>
+<div class="pub-item">
+  <div class="pub-venue">FAST&#39;26</div>
+  <div class="pub-content">
+    <strong>Here, There and Everywhere: The Past, the Present and the Future of Local Storage in Cloud</strong><br>
 <span class="name">Leping Yang</span>, <strong><span class="name">Yanbo Zhou</span></strong>, <span class="name">Gong Zeng</span>, <span class="name">Li Zhang</span>, <span class="name">Saisai Zhang</span>, <span class="name">Ruilin Wu</span>, <span class="name">Chaoyang Sun</span>, <span class="name">Shiyi Luo</span>, <span class="name">Wenrui Li</span>, <span class="name">Keqiang Niu</span>, <span class="name">Xiaolu Zhang</span>, <span class="name">Junping Wu</span>, <span class="name">Jiaji Zhu</span>, <span class="name">Jiesheng Wu</span>, <span class="name">Mariusz Barczak</span>, <span class="name">Wayne Gao</span>, <span class="name">Ruiming Lu</span>, <span class="name">Erci Xu</span>, <span class="name">Guangtao Xue</span><br>
 24th USENIX Conference on File and Storage Technologies (FAST), 2026.<br>
-<span class="pub-award">Erik Riedel Best Paper Award</span><br>
-<a href="https://www.usenix.org/system/files/fast26-yang.pdf">[Paper]</a> / <a href="../slides/FAST26_presentation.pdf">[Slides]</a> / <a href="https://www.usenix.org/conference/fast26/presentation/yang">[Talk]</a></p>
-</li>
-<li>
-<p><strong>Sleeping with One Eye Open: Fast, Sustainable Storage with Sandman</strong><br>
+<span class="pub-award">Best Paper Award</span><br>
+<span class="pub-note">Ristretto (our ASIC/SoC co-designed DPU architecture) has been deployed at scale in cloud data centers.</span><br>
+<a href="https://www.usenix.org/system/files/fast26-yang.pdf">[Paper]</a> / <a href="../slides/FAST26_presentation.pdf">[Slides]</a> / <a href="https://www.usenix.org/conference/fast26/presentation/yang">[Talk]</a>
+  </div>
+</div>
+
+<div class="pub-item">
+  <div class="pub-venue">SOSP&#39;25</div>
+  <div class="pub-content">
+    <strong>Sleeping with One Eye Open: Fast, Sustainable Storage with Sandman</strong><br>
 <strong><span class="name">Yanbo Zhou</span></strong>, <span class="name">Erci Xu</span>, <span class="name">Anisa Su</span>, <span class="name">Jim Harris</span>, <span class="name">Adam Manzanares</span>, <span class="name">Steven Swanson</span><br>
 31st ACM Symposium on Operating Systems Principles (SOSP), 2025.<br>
-<a href="../paper/sandman_sosp.pdf">[Paper]</a> / <a href="../slides/sandman_updated.pdf">[Slides]</a></p>
-</li>
-<li>
-<p><strong>CSAL: the Next-Gen Local Disks for the Cloud</strong><br>
+<a href="../paper/sandman_sosp.pdf">[Paper]</a> / <a href="../slides/sandman_updated.pdf">[Slides]</a>
+  </div>
+</div>
+
+<div class="pub-item">
+  <div class="pub-venue">EuroSys&#39;24</div>
+  <div class="pub-content">
+    <strong>CSAL: the Next-Gen Local Disks for the Cloud</strong><br>
 <strong><span class="name">Yanbo Zhou</span></strong>, <span class="name">Erci Xu</span>, <span class="name">Li Zhang</span>, <span class="name">Kapil Karkra</span>, <span class="name">Mariusz Barczak</span>, <span class="name">Wayne Gao</span>, <span class="name">Wojciech Malikowski</span>, <span class="name">Mateusz Kozlowski</span>, <span class="name">Lukasz Lasek</span>, <span class="name">Ruiming Lu</span>, <span class="name">Feng Yang</span>, <span class="name">Lilong Huang</span>, <span class="name">Xiaolu Zhang</span>, <span class="name">Keqiang Niu</span>, <span class="name">Jiaji Zhu</span>, <span class="name">Jiesheng Wu</span><br>
 19th ACM European Conference on Computer Systems (EuroSys), 2024.<br>
-<a href="../paper/csal_eurosys.pdf">[Paper]</a> / <a href="../slides/csal_eurosys_used_for_external.pdf">[Slides]</a> / <a href="https://www.theregister.com/2024/05/02/alibaba_cloud_csal_ecs_scaling/">[Press]</a> / <a href="https://www.solidigm.com/products/software/csal.html">[Project Page]</a></p>
-</li>
-</ul>
+<span class="pub-note">CSAL has been upstreamed into SPDK</span> (see our <a href="https://github.com/spdk/spdk/tree/master/lib/ftl">source code</a>)<br>
+<span class="pub-note">CSAL has been deployed at scale in cloud data centers</span> (see our <a href="../paper/csal_white_paper.pdf">white paper</a> and <a href="https://news.solidigm.com/en-WW/231383-csal-qlc-game-changer-and-open-source-solution-for-the-future/">story</a>) <br>
+<a href="../paper/csal_eurosys.pdf">[Paper]</a> / <a href="../slides/csal_eurosys_used_for_external.pdf">[Slides]</a> / <a href="https://www.theregister.com/2024/05/02/alibaba_cloud_csal_ecs_scaling/">[Press]</a> / <a href="https://www.solidigm.com/products/software/csal.html">[Project Page]</a><br>
+[Talks from my collaborators: <a href="https://www.youtube.com/watch?v=uLFYkoJaYpM">Tech Field Day'22</a>, <a href="https://www.youtube.com/watch?v=tAdQC5G0S8o">Tech Field Day'23</a>, <a href="https://www.youtube.com/watch?v=qeNBSjGq0dA">SNIA SDC'22</a>, <a href="https://www.theregister.com/2024/05/02/alibaba_cloud_csal_ecs_scaling/">SNIA SDC'23</a>]
+  </div>
+</div>
+
+<div class="pub-item">
+  <div class="pub-venue">ATC&#39;20</div>
+  <div class="pub-content">
+    <strong>Spool: Reliable Virtualized NVMe Storage Pool in Public Cloud Infrastructure</strong><br>
+<span class="name">Shuai Xue</span>, <span class="name">Shang Zhao</span>, <span class="name">Quan Chen</span>, <span class="name">Gang Deng</span>, <span class="name">Zheng Liu</span>, <span class="name">Jie Zhang</span>, <span class="name">Zhuo Song</span>, <span class="name">Tao Ma</span>, <span class="name">Yong Yang</span>, <strong><span class="name">Yanbo Zhou</span></strong>, <span class="name">Keqiang Niu</span>, <span class="name">Sijie Sun</span>, <span class="name">Minyi Guo</span><br>
+2020 USENIX Annual Technical Conference (ATC), 2020.<br>
+<a href="https://www.usenix.org/system/files/atc20-xue_0.pdf">[Paper]</a> / <a href="https://www.usenix.org/system/files/atc20-paper398-slides-xue.pdf">[Slides]</a>
+  </div>
+</div>
+
+<div class="pub-item">
+  <div class="pub-venue">arXiv&#39;26a</div>
+  <div class="pub-content">
+    <strong>Life in the Fast Lane: Scaling Agent Sandboxes with Cross-Node Fan-Out</strong><br>
+<strong><span class="name">Yanbo Zhou</span></strong>, <span class="name">Jinyoung Moon</span>, <span class="name">Anisa Su</span>, <span class="name">Kyumin Park</span>, <span class="name">Dongjoo Seo</span>, <span class="name">Zaifeng Pan</span>, <span class="name">Yufei Ding</span>, <span class="name">Steven Swanson</span><br>
+arXiv preprint arXiv:2612.14394, 2026.<br>
+Under submission<br>
+<a href="https://arxiv.org/abs/2612.14394">[Paper]</a>
+  </div>
+</div>
+
+<div class="pub-item">
+  <div class="pub-venue">arXiv&#39;26b</div>
+  <div class="pub-content">
+    <strong>HiState: Hierarchical Prefix Cache Management for Hybrid LLM Serving in Agentic Workloads</strong><br>
+<span class="name">Zaifeng Pan*</span>, <span class="name">Lucas Wang*</span>, <span class="name">Xinwei Qiang</span>, <strong><span class="name">Yanbo Zhou</span></strong>, <span class="name">Chang Chen</span>, <span class="name">Zhengding Hu</span>, <span class="name">Yue Guan</span>, <span class="name">Yufei Ding</span><br>
+arXiv preprint arXiv:2610.41508, 2026.<br>
+Under submission<br>
+<a href="https://arxiv.org/abs/2610.41508">[Paper]</a>
+  </div>
+</div>
+
+<div class="pub-item">
+  <div class="pub-venue">arXiv&#39;26c</div>
+  <div class="pub-content">
+    <strong>SmoothAgent: Efficient Long-Horizon LLM-Based Agent Serving with Lookahead Context Engineering</strong><br>
+<span class="name">Zaifeng Pan</span>, <span class="name">Qianxu Wang</span>, <span class="name">Zhengding Hu</span>, <span class="name">Chang Chen</span>, <span class="name">Yue Guan</span>, <strong><span class="name">Yanbo Zhou</span></strong>, <span class="name">Steven Swanson</span>, <span class="name">Yufei Ding</span><br>
+arXiv preprint arXiv:2607.00151, 2026.<br>
+Under submission<br>
+<a href="https://arxiv.org/abs/2607.00151">[Paper]</a>
+  </div>
+</div>
+
 <p><a href="../publications/">Full publication list</a></p>
 
 

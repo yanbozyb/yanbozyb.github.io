@@ -8,8 +8,9 @@ description: Publications
 {{< pub venue="TOS'26" >}}
 **Cloud Local Storage Goes Elastic: From Hardware Offloading to Hybrid Architecture**  
 <span class="name">Erci Xu</span>, <span class="name">Leping Yang</span>, **<span class="name">Yanbo Zhou</span>**, <span class="name">Gong Zeng</span>, <span class="name">Li Zhang</span>, <span class="name">Saisai Zhang</span>, <span class="name">Ruilin Wu</span>, <span class="name">Chaoyang Sun</span>, <span class="name">Shiyi Luo</span>, <span class="name">Wenrui Li</span>, <span class="name">Keqiang Niu</span>, <span class="name">Xiaolu Zhang</span>, <span class="name">Junping Wu</span>, <span class="name">Jiaji Zhu</span>, <span class="name">Jiesheng Wu</span>, <span class="name">Mariusz Barczak</span>, <span class="name">Wayne Gao</span>, <span class="name">Ruiming Lu</span>, <span class="name">Guangtao Xue</span>  
-To appear at ACM Transactions on Storage (TOS), 2026.  
-<span class="pub-note">Invited Paper (extended version for FAST'26)</span>
+ACM Transactions on Storage (TOS), 2026.  
+<span class="pub-note">Invited Paper (extended version for FAST'26)</span>  
+[[Paper]](https://dl.acm.org/doi/10.1145/3840399)
 {{< /pub >}}
 
 {{< pub venue="OSDI'26" >}}
@@ -23,7 +24,8 @@ To appear at ACM Transactions on Storage (TOS), 2026.
 **Here, There and Everywhere: The Past, the Present and the Future of Local Storage in Cloud**  
 <span class="name">Leping Yang</span>, **<span class="name">Yanbo Zhou</span>**, <span class="name">Gong Zeng</span>, <span class="name">Li Zhang</span>, <span class="name">Saisai Zhang</span>, <span class="name">Ruilin Wu</span>, <span class="name">Chaoyang Sun</span>, <span class="name">Shiyi Luo</span>, <span class="name">Wenrui Li</span>, <span class="name">Keqiang Niu</span>, <span class="name">Xiaolu Zhang</span>, <span class="name">Junping Wu</span>, <span class="name">Jiaji Zhu</span>, <span class="name">Jiesheng Wu</span>, <span class="name">Mariusz Barczak</span>, <span class="name">Wayne Gao</span>, <span class="name">Ruiming Lu</span>, <span class="name">Erci Xu</span>, <span class="name">Guangtao Xue</span>  
 24th USENIX Conference on File and Storage Technologies (FAST), 2026.  
-<span class="pub-award">Erik Riedel Best Paper Award</span>  
+<span class="pub-award">Best Paper Award</span>  
+<span class="pub-note">Ristretto (our ASIC/SoC co-designed DPU architecture) has been deployed at scale in cloud data centers.</span>  
 [[Paper]](https://www.usenix.org/system/files/fast26-yang.pdf) / [[Slides]](../slides/FAST26_presentation.pdf) / [[Talk]](https://www.usenix.org/conference/fast26/presentation/yang)
 {{< /pub >}}
 
@@ -39,7 +41,7 @@ To appear at ACM Transactions on Storage (TOS), 2026.
 **<span class="name">Yanbo Zhou</span>**, <span class="name">Erci Xu</span>, <span class="name">Li Zhang</span>, <span class="name">Kapil Karkra</span>, <span class="name">Mariusz Barczak</span>, <span class="name">Wayne Gao</span>, <span class="name">Wojciech Malikowski</span>, <span class="name">Mateusz Kozlowski</span>, <span class="name">Lukasz Lasek</span>, <span class="name">Ruiming Lu</span>, <span class="name">Feng Yang</span>, <span class="name">Lilong Huang</span>, <span class="name">Xiaolu Zhang</span>, <span class="name">Keqiang Niu</span>, <span class="name">Jiaji Zhu</span>, <span class="name">Jiesheng Wu</span>  
 19th ACM European Conference on Computer Systems (EuroSys), 2024.  
 <span class="pub-note">CSAL has been upstreamed into SPDK</span> (see our [source code](https://github.com/spdk/spdk/tree/master/lib/ftl))  
-<span class="pub-note">CSAL has been deployed in production cloud infrastructure</span> (see our [white paper](../paper/csal_white_paper.pdf) and [story](https://news.solidigm.com/en-WW/231383-csal-qlc-game-changer-and-open-source-solution-for-the-future/))    
+<span class="pub-note">CSAL has been deployed at scale in cloud data centers</span> (see our [white paper](../paper/csal_white_paper.pdf) and [story](https://news.solidigm.com/en-WW/231383-csal-qlc-game-changer-and-open-source-solution-for-the-future/))    
 [[Paper]](../paper/csal_eurosys.pdf) / [[Slides]](../slides/csal_eurosys_used_for_external.pdf) / [[Press]](https://www.theregister.com/2024/05/02/alibaba_cloud_csal_ecs_scaling/) / [[Project Page]](https://www.solidigm.com/products/software/csal.html)  
 [Talks from my collaborators: [Tech Field Day'22](https://www.youtube.com/watch?v=uLFYkoJaYpM), [Tech Field Day'23](https://www.youtube.com/watch?v=tAdQC5G0S8o), [SNIA SDC'22](https://www.youtube.com/watch?v=qeNBSjGq0dA), [SNIA SDC'23](https://www.theregister.com/2024/05/02/alibaba_cloud_csal_ecs_scaling/)]
 {{< /pub >}}
@@ -67,29 +69,39 @@ To appear at ACM Transactions on Storage (TOS), 2026.
 {{< /pub >}}
 
 {{< colorHeadLight color=black >}}Preprints{{< /colorHeadLight >}}
-{{< pub venue="2026" >}}
+{{< pub venue="arXiv'26a" >}}
+**Life in the Fast Lane: Scaling Agent Sandboxes with Cross-Node Fan-Out**  
+**<span class="name">Yanbo Zhou</span>**, <span class="name">Jinyoung Moon</span>, <span class="name">Anisa Su</span>, <span class="name">Kyumin Park</span>, <span class="name">Dongjoo Seo</span>, <span class="name">Zaifeng Pan</span>, <span class="name">Yufei Ding</span>, <span class="name">Steven Swanson</span>  
+arXiv preprint arXiv:2612.14394, 2026.  
+Under submission  
+[[Paper]](https://arxiv.org/abs/2612.14394)
+{{< /pub >}}
+
+{{< pub venue="arXiv'26b" >}}
 **HiState: Hierarchical Prefix Cache Management for Hybrid LLM Serving in Agentic Workloads**  
 <span class="name">Zaifeng Pan*</span>, <span class="name">Lucas Wang*</span>, <span class="name">Xinwei Qiang</span>, **<span class="name">Yanbo Zhou</span>**, <span class="name">Chang Chen</span>, <span class="name">Zhengding Hu</span>, <span class="name">Yue Guan</span>, <span class="name">Yufei Ding</span>  
 arXiv preprint arXiv:2610.41508, 2026.  
+Under submission  
 [[Paper]](https://arxiv.org/abs/2610.41508)
 {{< /pub >}}
 
-{{< pub venue="2026" >}}
+{{< pub venue="arXiv'26c" >}}
 **SmoothAgent: Efficient Long-Horizon LLM-Based Agent Serving with Lookahead Context Engineering**  
 <span class="name">Zaifeng Pan</span>, <span class="name">Qianxu Wang</span>, <span class="name">Zhengding Hu</span>, <span class="name">Chang Chen</span>, <span class="name">Yue Guan</span>, **<span class="name">Yanbo Zhou</span>**, <span class="name">Steven Swanson</span>, <span class="name">Yufei Ding</span>  
 arXiv preprint arXiv:2607.00151, 2026.  
+Under submission  
 [[Paper]](https://arxiv.org/abs/2607.00151)
 {{< /pub >}}
 
 {{< colorHeadLight color=black >}}Book Chapters{{< /colorHeadLight >}}
-{{< pub venue="PHEI'19" >}}
+{{< pub venue="2019" >}}
 **Linux Open Source Storage: from Ceph to Container (Chinese Edition)**  
 Publishing House of Electronics Industry (PHEI), 2019.  
 [[Book Link]](https://www.amazon.com/%E8%8B%B1%E7%89%B9%E5%B0%94%E4%BA%9A%E5%A4%AA%E7%A0%94%E5%8F%91%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E7%BC%96%E8%91%97-ebook/dp/B09PHKJRJ8?language=en_US)
 {{< /pub >}}
 
 {{< colorHeadLight color=black >}}Tech Reports{{< /colorHeadLight >}}
-{{< pub venue="Report'23" >}}
+{{< pub venue="2023" >}}
 **A Media-Aware Cloud Storage Acceleration Layer (CSAL) Cache Solution with Intel Optane SSDs for Alibaba EBS Local Disk D3C Service**  
 **<span class="name">Yanbo Zhou</span>**, <span class="name">Li Zhang</span>, <span class="name">Kapil Karkra</span>, <span class="name">Wayne Gao</span>, <span class="name">Chunhong Mao</span>, <span class="name">Mariusz Barczak</span>  
 Intel White Paper, 2023  
